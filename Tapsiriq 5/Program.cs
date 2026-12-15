@@ -1,4 +1,4 @@
-﻿namespace Tapsiriqlar_5
+namespace Tapsiriq_5
 {
     internal class Program
     {

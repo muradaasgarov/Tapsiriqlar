@@ -1,4 +1,4 @@
-﻿namespace Tapsiriqlar_2
+namespace Tapsiriq_2
 {
     internal class Program
     {
@@ -24,7 +24,7 @@
             }
 
             Console.WriteLine();
-            Console.WriteLine(" Cut ededlerin sayi: " + say);
+            Console.WriteLine("Cut ededlerin sayi: " + say);
 
             Console.Write("Tek ededler: ");
             foreach (int e in ededler)
@@ -32,7 +32,6 @@
                 if (e % 2 != 0)
                 {
                     Console.Write(e + " ");
-                    say++;
                 }
             }
         }
